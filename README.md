@@ -3,6 +3,8 @@
 Aplicación móvil desarrollada con **React Native + Expo** que reproduce el diseño
 *Contact Us* de Figma, aplicando la metodología **Atomic Design**.
 
+![Pantalla Contact Us](docs/img/app-contact-us.png)
+
 ## Tecnologías
 
 - Expo SDK 58 y React Native 0.88
